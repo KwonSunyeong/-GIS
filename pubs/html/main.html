@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta http-equiv="Content-Script-Type" content="text/javascript">	
+	<meta http-equiv="Content-Style-Type" content="text/css">
+	<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta http-equiv="X-UA-Compatible" content="IE=9"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>김해 공간정보 통합시스템</title>
+
+    <link rel="stylesheet" href="../css/main.css">
+    <link rel="stylesheet" href="../css/default.css">
+
+    <script type="text/javascript" src="../js/jquery-3.6.0.min.js"></script>
+    <script type="text/javascript" src="../js/jquery-ui.js"></script>
+    <script type="text/javascript" src="../js/script.js"></script>
+</head>
+
+<body>
+    <!-- wrapper -->
+    <div id="wrapper">
+
+        <!-- header -->
+        <div id="header">
+            <div class="header_fix">
+                <div class="fl">
+                    <a href=""><img src="../img/main/logo.png" alt="가야왕도 김해" ></img></a>
+                    <img src="../img/main/slogan.png" alt="꿈이 이루어지는 따뜻한 행복도시 김해"></img>
+                </div>
+                <ul class="login">
+                    <a href=""><li>로그인</li></a>
+                    <a href=""><li>GPKI로그인</li></a>
+                    <a href=""><li>등록신청</li></a>
+                </ul>
+            </div>
+            <div class="mainContainer">
+                <div class="title"> 
+                    <ul>
+                        <li>공간정보 통합시스템</li>
+                        <li>Spatial information intergration system</li>
+                    </ul>
+                </div>
+                <div class="gnb">
+                    <div class="menu-box">
+                        <p>Quick<br>menu</p>
+                        <ul>
+                            <li><a href="" class="link01">통합검색</a></li>
+                            <li><a href="" class="link02">도로</a></li>
+                            <li><a href="" class="link03">상수</a></li>
+                            <li><a href="" class="link04">하수</a></li>
+                            <li><a href="" class="link05">인허가</a></li>
+                            <li><a href="" class="link06">하천</a></li>
+                            <li><a href="" class="link07">개발제한구역</a></li>
+                            <li><a href="" class="link08">통계</a></li>
+                            <li><a href="" class="link09">급수</a></li>
+                            <li><a href="" class="link10">배수설비</a></li>
+                            <li><a href="" class="link11">지하시설물</a></li>
+                            <li><a href="" class="link12">편집</a></li>
+                            <li><a href="" class="link13">도로굴착</a></li>
+                            <li><a href="" class="link14">3D</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- bottom -->
+        <div id="bottom">
+            <div class="board">
+                <h1>BOARD</h1>
+                <div class="tabmenu">
+                    <ul class="button">
+                        <li id="tab_notice" onclick="go_notice()">공지사항</li>
+                        <li id="tab_reference" onclick="go_reference()">자료실</li>
+                        <li id="tab_drone" onclick="go_drone()">드론 지원 요청</li>
+                        <li id="tab_faq" onclick="go_faq()">FAQ</li>
+                    </ul>
+                    <div class="popbox">
+                        <!-- 공지사항 -->
+                        <ul class="notice">
+                            <li class="pop01">
+                                <p class="date">2022-05-13</p>
+                                <p class="text">공지사항 글자 수 테스트입니다.<br>공지사항 글자 수 테스트입니다.</p>
+                                <p class="name">1번 관리자</p>
+                            </li>
+                            <li class="pop02">
+                                <p class="date">2022-05-13</p>
+                                <p class="text">공지사항 글자 수 테스트입니다.<br>공지사항 글자 수 테스트입니다.</p>
+                                <p class="name">관리자</p>
+                            </li>
+                            <li class="pop03">
+                                <p class="date">2022-05-13</p>
+                                <p class="text">공지사항 글자 수 테스트입니다.<br>공지사항 글자 수 테스트입니다.</p>
+                                <p class="name">관리자</p>
+                            </li>
+                        </ul>
+                        <!-- 자료실 -->
+                        <ul class="reference">
+                            <li class="pop01">
+                                <p class="date">2022-05-13</p>
+                                <p class="text">자료실 테스트입니다.<br>공지사항 글자 수 테스트입니다.</p>
+                                <p class="name">2번관리자</p>
+                            </li>
+                            <li class="pop02">
+                                <p class="date">2022-05-13</p>
+                                <p class="text">자료실 테스트입니다.<br>공지사항 글자 수 테스트입니다.</p>
+                                <p class="name">관리자</p>
+                            </li>
+                            <li class="pop03">
+                                <p class="date">2022-05-13</p>
+                                <p class="text">자료실 테스트입니다.<br>공지사항 글자 수 테스트입니다.</p>
+                                <p class="name">관리자</p>
+                            </li>
+                        </ul>
+                        <!-- 드론 지원 요청 -->
+                        <ul class="drone">
+                            <li class="pop01">
+                                <p class="date">2022-05-13</p>
+                                <p class="text">드론지원요청 테스트입니다.<br>공지사항 글자 수 테스트입니다.</p>
+                                <p class="name">3번관리자</p>
+                            </li>
+                            <li class="pop02">
+                                <p class="date">2022-05-13</p>
+                                <p class="text">드론지원요청 테스트입니다.<br>공지사항 글자 수 테스트입니다.</p>
+                                <p class="name">관리자</p>
+                            </li>
+                            <li class="pop03">
+                                <p class="date">2022-05-13</p>
+                                <p class="text">드론지원요청 테스트입니다.<br>공지사항 글자 수 테스트입니다.</p>
+                                <p class="name">관리자</p>
+                            </li>
+                        </ul>
+                        <!-- FAQ -->
+                        <ul class="faq">
+                            <li class="pop01">
+                                <p class="date">2022-05-13</p>
+                                <p class="text">FAQ 테스트입니다.<br>공지사항 글자 수 테스트입니다.</p>
+                                <p class="name">4번관리자</p>
+                            </li>
+                            <li class="pop02">
+                                <p class="date">2022-05-13</p>
+                                <p class="text">FAQ 테스트입니다.<br>공지사항 글자 수 테스트입니다.</p>
+                                <p class="name">관리자</p>
+                            </li>
+                            <li class="pop03">
+                                <p class="date">2022-05-13</p>
+                                <p class="text">FAQ 테스트입니다.<br>공지사항 글자 수 테스트입니다.</p>
+                                <p class="name">관리자</p>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="system">
+                <h1>연계시스템</h1>
+                <ul class="indicate">
+                    <li>
+                        <p>건축행정정보시스템(세움터)</p>
+                        <div>EAIS</div>
+                    </li>
+                    <li>
+                        <p>건축행정정보시스템(세움터)</p>
+                        <div>EAIS</div>
+                    </li>
+                    <li>
+                        <p>건축행정정보시스템(세움터)</p>
+                        <div>EAIS</div>
+                    </li>
+                    <li>
+                        <p>건축행정정보시스템(세움터)</p>
+                        <div>EAIS</div>
+                    </li>
+                    <li>
+                        <p>건축행정정보시스템(세움터)</p>
+                        <div>EAIS</div>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- footer -->
+        <div id="footer">
+            <div class="info">
+                <img src="../img/main/logo_gray.png" art="가야왕도 김해"></img>
+                <div class="text">
+                    <p>김해시 정보통신담당관 공간정보팀 50924 경상남도 김해시 김해대로 2401(부원동) &nbsp;&nbsp;&nbsp;&nbsp; T.055-330-2871</p>
+                    <p>CopyrightGimhae City, All Rights Reserved.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

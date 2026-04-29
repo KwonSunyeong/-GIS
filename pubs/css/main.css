@@ -1,0 +1,96 @@
+@charset "UTF-8";
+
+@import url(default.css);
+@import url(fwall.min.css);
+
+
+
+/* layout*/
+body {position:relative;min-width:1280px;width:100%;height:100%;overflow:auto;overflow-x:hidden;}
+#wrapper {position:relative;top:0;left:0;}
+#header {position:relative;min-width:1280px;width:100%;height: 900px; background: url('../img/main/mainBackground.png') no-repeat center;}
+#bottom {position:relative;min-width:1280px;width:100%;height: 858px; background: url('../img/main/bottomBackground.png') no-repeat center;}
+#footer {position:relative;min-width:1280px;width:100%;height: 180px; background: #e9e9e9;}
+
+
+/* header */
+.header_fix{width: 1200px; margin: 0 auto; padding-top:25px;}
+.header_fix .fl{float: left;}
+.header_fix .fl img:nth-child(2){margin: 6px 0 0 20px;}
+.header_fix .login{float: right;}
+.header_fix .login a{float: left; margin: 8px 0 0 15px; font: 300 15px 'notokr'; color: #fff;}
+.mainContainer .title ul{width: 1200px; margin: 240px auto 0;}
+.mainContainer .title ul li{font: 500 50px 'omni'; color: #fff;}
+.mainContainer .title ul li:nth-child(2){font: 500 23px 'omni'; color: #81bed8;}
+.mainContainer .gnb{position: relative; max-width: 1200px; height: 380px; margin: 100px auto 0; background-color: #fff; border-radius: 0 10px 10px 0; opacity: 0.9;}
+.mainContainer .gnb:before{z-index: -1; content: '';display: block;position: absolute;top: 0;left: -40%;height: 100%;width: 50%;background: #fff;}
+.mainContainer .gnb .menu-box{display: flex; padding: 48px 0;}
+.mainContainer .gnb .menu-box p{padding-top: 20px; font: 600 35px 'score'; color: #212121; line-height: 1;border-bottom: 3px solid #e83f7f;width: 3.5%; height: 85px;}
+.mainContainer .gnb .menu-box ul{display: flex; flex-wrap: wrap; width: 1050px; margin-left: 95px;}
+.mainContainer .gnb .menu-box ul li{width: calc(100% / 7);text-align: center; font: 600 16px 'score';color: #000;}
+.mainContainer .gnb .menu-box ul li a{display: block;border-radius: 10px;padding: 20px 0;}
+.mainContainer .gnb .menu-box ul li a:hover{background: #e83f7f;color: #fff;}
+.mainContainer .gnb .menu-box ul li a:before{display: block; content: '';margin: 0 auto 12px auto; width: 70px; height: 70px;background-position: center; background-repeat: no-repeat;background-size: contain;}
+.mainContainer .gnb .menu-box ul li .link01{color: #e83f7f;}
+
+/* icon */
+.mainContainer .gnb .menu-box ul .link01::before{background-image: url('../img/main/search.png');}
+.mainContainer .gnb .menu-box ul .link02::before{background-image: url('../img/main/road.png');}
+.mainContainer .gnb .menu-box ul .link03::before{background-image: url('../img/main/constants.png');}
+.mainContainer .gnb .menu-box ul .link04::before{background-image: url('../img/main/Sewage.png');}
+.mainContainer .gnb .menu-box ul .link05::before{background-image: url('../img/main/licensing and licensing.png');}
+.mainContainer .gnb .menu-box ul .link06::before{background-image: url('../img/main/fluvial.png');}
+.mainContainer .gnb .menu-box ul .link07::before{background-image: url('../img/main/development restricted area.png');}
+.mainContainer .gnb .menu-box ul .link08::before{background-image: url('../img/main/statistic.png');}
+.mainContainer .gnb .menu-box ul .link09::before{background-image: url('../img/main/water supply.png');}
+.mainContainer .gnb .menu-box ul .link10::before{background-image: url('../img/main/drainage system.png');}
+.mainContainer .gnb .menu-box ul .link11::before{background-image: url('../img/main/underground facility.png');}
+.mainContainer .gnb .menu-box ul .link12::before{background-image: url('../img/main/editioin.png');}
+.mainContainer .gnb .menu-box ul .link13::before{background-image: url('../img/main/road excavation.png');}
+.mainContainer .gnb .menu-box ul .link14::before{background-image: url('../img/main/3d.png');}
+
+/* icon_white */
+.mainContainer .gnb .menu-box ul .link01:hover:before{background-image: url('../img/main/search_white.png');}
+.mainContainer .gnb .menu-box ul .link02:hover:before{background-image: url('../img/main/road_white.png');}
+.mainContainer .gnb .menu-box ul .link03:hover:before{background-image: url('../img/main/constants_white.png');}
+.mainContainer .gnb .menu-box ul .link04:hover:before{background-image: url('../img/main/Sewage_white.png');}
+.mainContainer .gnb .menu-box ul .link05:hover:before{background-image: url('../img/main/licensing and licensing_white.png');}
+.mainContainer .gnb .menu-box ul .link06:hover:before{background-image: url('../img/main/fluvial_white.png');}
+.mainContainer .gnb .menu-box ul .link07:hover:before{background-image: url('../img/main/development restricted area_white.png');}
+.mainContainer .gnb .menu-box ul .link08:hover:before{background-image: url('../img/main/statistic_white.png');}
+.mainContainer .gnb .menu-box ul .link09:hover:before{background-image: url('../img/main/water supply_white.png');}
+.mainContainer .gnb .menu-box ul .link10:hover:before{background-image: url('../img/main/drainage system_white.png');}
+.mainContainer .gnb .menu-box ul .link11:hover:before{background-image: url('../img/main/underground facility_white.png');}
+.mainContainer .gnb .menu-box ul .link12:hover:before{background-image: url('../img/main/editioin_white.png');}
+.mainContainer .gnb .menu-box ul .link13:hover:before{background-image: url('../img/main/road excavation_white.png');}
+.mainContainer .gnb .menu-box ul .link14:hover:before{background-image: url('../img/main/3d_white.png');}
+
+
+/* bottom */
+.board {width: 1200px;margin: 0 auto; padding-top: 105px;}
+.board h1{text-align: center; font: 700 38px 'score';color: #919191;}
+.board .tabmenu{display: flex;margin-top: 60px; justify-content: space-between;}
+.board .tabmenu .button li{width: 200px; height: 58px; padding-left: 25px; font: 600 22px 'score';color: #9e9d9d; line-height: 60px;border-radius: 5px 5px 5px 20px;cursor: pointer;}
+.board .tabmenu .button .on{background: #e83f7f; color: #fff; background-image: url('../img/main/direction_white.png'); background-repeat: no-repeat;background-position: 195px 25px; box-shadow: 0 0 8px 2px #eccbd7;}
+.board .tabmenu .popbox li{display: inline-block; width: 280px; height: 232px; margin-left: 26px; border-radius: 10px;background: #fff;box-shadow: -7px 7px 30px 2px #e6e6e6;}
+.board .tabmenu .popbox li p{width: 210px; margin: 0 auto;}
+.board .tabmenu .popbox li .date{margin-top: 30px; font: 600 14px 'score'; color: #8d8d8d;}
+.board .tabmenu .popbox li .text{margin-top: 20px; height: 90px; font: 400 16px 'notokr'; color: #212121;}
+.board .tabmenu .popbox li .name{margin-top: 25px; font: 300 13px 'notokr'; color: #8d8d8d;}
+.system{width: 1200px;margin: 0 auto; margin-top: 140px;}
+.system h1{text-align: center; font: 600 30px 'score';color: #919191;}
+.system .indicate{display: flex; justify-content: center; margin-top: 50px;}
+.system .indicate li{width: 20%; border-left: 1px solid #cecece;}
+.system .indicate li:nth-child(1){border-left: none;}
+.system .indicate li p{width: 200px; margin: 0 auto 0; font: 300 16px 'score';color: #212121;}
+.system .indicate li div{position: relative; margin: 12px 0 0 35px;font: 300 16px 'score';color: #212121;}
+.system .indicate li div:before{position: absolute; left: -16px; top: 8px; content: '';display: block; width: 8px; height: 8px;border-radius: 20px;background: #b8b8b8;}
+.system .indicate li:nth-child(2) div::before{background: #ff0000;}
+.system .indicate li:nth-child(4) div::before{background: #ff0000;}
+
+
+/* footer */
+.info {width: 1200px; margin: 0 auto; padding-top: 65px; display: flex; justify-content: center;}
+.info img{width: 134px;height: 55px; margin-top: -6px;}
+.info .text{margin-left: 25px;}
+.info .text p{font: 300 16px 'score'; color: #888; line-height: 1.8;}
